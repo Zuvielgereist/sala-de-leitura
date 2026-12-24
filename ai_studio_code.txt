@@ -1,0 +1,6 @@
+mesa-de-leitura/
+├── wrangler.jsonc
+├── src/
+│   └── index.js
+└── public/
+    └── index.html
